@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030914">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>J.A.R.V.I.S.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="interface" id="interface">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">J</span>
+        <div>
+          <div class="brand-name">J.A.R.V.I.S.</div>
+          <div class="brand-subtitle">JUST A RATHER VERY INTELLIGENT SYSTEM</div>
+        </div>
+      </div>
+
+      <div class="datetime">
+        <div id="clock">00:00:00</div>
+        <div id="date">CARREGANDO DATA...</div>
+      </div>
+    </header>
+
+    <section class="dashboard">
+
+      <aside class="systems panel">
+        <div class="panel-heading">
+          <span class="panel-line"></span>
+          SISTEMAS
+        </div>
+
+        <div class="system-item"><span class="system-icon">◈</span><span>Estudos</span><i></i></div>
+        <div class="system-item"><span class="system-icon">⌁</span><span>Clima</span><i></i></div>
+        <div class="system-item"><span class="system-icon">＋</span><span>Calculadora</span><i></i></div>
+        <div class="system-item"><span class="system-icon">▦</span><span>Agenda</span><i></i></div>
+        <div class="system-item"><span class="system-icon">⌕</span><span>Pesquisas</span><i></i></div>
+        <div class="system-item"><span class="system-icon">✧</span><span>Frase do dia</span><i></i></div>
+      </aside>
+
+      <section class="reactor-area">
+        <div class="reactor-label">NÚCLEO DE ENERGIA</div>
+
+        <div class="reactor" id="reactor">
+          <div class="reactor-glow"></div>
+          <div class="ring ring-outer"></div>
+          <div class="ring ring-middle"></div>
+          <div class="ring ring-inner"></div>
+          <div class="ring ring-detail"></div>
+
+          <div class="core-frame">
+            <div class="core">
+              <div class="core-center"></div>
+            </div>
+          </div>
+
+          <div class="reactor-cross cross-one"></div>
+          <div class="reactor-cross cross-two"></div>
+        </div>
+
+        <div class="core-caption" id="coreCaption">NÚCLEO EM ESPERA</div>
+        <div class="core-subcaption" id="coreSubcaption">AGUARDANDO COMANDO</div>
+      </section>
+
+      <aside class="status panel">
+        <div class="panel-heading">
+          <span class="panel-line"></span>
+          STATUS
+        </div>
+
+        <div class="status-item">
+          <div class="status-label">BATERIA</div>
+          <div class="status-value" id="battery">INDISPONÍVEL</div>
+          <div class="status-track"><div id="batteryBar"></div></div>
+        </div>
+
+        <div class="status-item">
+          <div class="status-label">LOCALIZAÇÃO</div>
+          <div class="status-value" id="location">AGUARDANDO PERMISSÃO</div>
+        </div>
+      </aside>
+
+    </section>
+
+    <div class="activity-line" id="activityLine">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <section class="assistant-area">
+      <div class="response" id="response" aria-live="polite"></div>
+
+      <div class="input-bar">
+        <button class="control-button mic-button" id="micButton" aria-label="Ativar microfone">
+          <span class="mic-symbol">🎙</span>
+        </button>
+
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Fale ou digite um comando..."
+          autocomplete="off"
+        >
+
+        <input id="fileInput" type="file" accept="image/*,video/*" hidden>
+
+        <button class="control-button attach-button" id="attachButton" aria-label="Anexar arquivo">
+          ＋
+        </button>
+
+        <button class="control-button send-button" id="sendButton" aria-label="Enviar">
+          ➤
+        </button>
+      </div>
+
+      <div class="footer-status" id="voiceStatus">SISTEMA EM ESPERA</div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
